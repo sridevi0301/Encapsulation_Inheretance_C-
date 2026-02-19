@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\bin\Debug\net10.0\animalinheretance.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\bin\Debug\net10.0\animalinheretance.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\bin\Debug\net10.0\animalinheretance.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\bin\Debug\net10.0\animalinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\bin\Debug\net10.0\animalinheretance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\refint\animalinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\animalinheretance.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\animalinheretance\obj\Debug\net10.0\ref\animalinheretance.dll

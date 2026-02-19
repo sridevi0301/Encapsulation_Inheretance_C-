@@ -1,0 +1,4 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\employeeinheritance\obj\Debug\net10.0\employeeinheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\employeeinheritance\obj\Debug\net10.0\employeeinheritance.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\employeeinheritance\obj\Debug\net10.0\employeeinheritance.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\employeeinheritance\obj\Debug\net10.0\employeeinheritance.csproj.CoreCompileInputs.cache

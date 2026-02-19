@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\bin\Debug\net10.0\programmerinheritance.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\bin\Debug\net10.0\programmerinheritance.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\bin\Debug\net10.0\programmerinheritance.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\bin\Debug\net10.0\programmerinheritance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\bin\Debug\net10.0\programmerinheritance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\refint\programmerinheritance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\programmerinheritance.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\programmerinheritance\obj\Debug\net10.0\ref\programmerinheritance.dll

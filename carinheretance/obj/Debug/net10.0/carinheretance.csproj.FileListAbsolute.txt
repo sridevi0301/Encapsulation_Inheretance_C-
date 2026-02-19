@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\bin\Debug\net10.0\carinheretance.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\bin\Debug\net10.0\carinheretance.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\bin\Debug\net10.0\carinheretance.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\bin\Debug\net10.0\carinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\bin\Debug\net10.0\carinheretance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\refint\carinheretance.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\carinheretance.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\carinheretance\obj\Debug\net10.0\ref\carinheretance.dll
